@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+manatee-bitcoin-payments/vendor/
+manatee-bitcoin-payments/.phpunit.cache/
+node_modules/
+manatee-bitcoin-payments/.phpcs-cache
+build/
+
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+docker-compose.ziptest.yaml
+
+.venv/
+__pycache__/
