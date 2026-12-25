@@ -1,4 +1,4 @@
 # 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
 CairoSVG==2.9.1
 Pillow==13.0.0
-zxing-cpp==3.2.0.post1
+zxing-cpp==3.2.2
